@@ -11,7 +11,7 @@ function createBoard(){
   startCells.forEach((cell,index)=>{
     const cellElement=document.createElement("div")
     cellElement.classList.add("square")
-    gameBoard.appened(cellElement)
+    gameBoard.append(cellElement)
   })
 };
 
