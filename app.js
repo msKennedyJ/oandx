@@ -20,11 +20,11 @@ function createBoard(){
 createBoard();
 
 function addGo(e) {
-  console.log("clicked",e.target)
   const goDisplay = document.createElement("div")
   goDisplay.classList.add(go)
   e.target.append(goDisplay)
   go = go === "circle" ? "cross" : "circle"
+  infoDisplay.textContent = "it is now" + go "'s go"
 };
 
 
