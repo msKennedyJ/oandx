@@ -43,6 +43,13 @@ function checkScore(){
         infoDisplay.textContent = "Circle Wins"
       }  
       })
+    winningCombos.forEach(array => {
+    const crossWins = array.every(cell =>
+      allSquares[cell].firstChild?.classList.contains("cross"))
+      if (crossWins){
+        infoDisplay.textContent = "Cross Wins"
+      }  
+      })
 
 };
 
