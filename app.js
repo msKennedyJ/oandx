@@ -41,6 +41,7 @@ function checkScore(){
       allSquares[cell].firstChild?.classList.contains("circle"))
       if (circleWins){
         infoDisplay.textContent = "Circle Wins"
+        allSquares.forEach(square => square.replaceWith(square.cloneNode(true)))
       }  
       })
     winningCombos.forEach(array => {
@@ -48,6 +49,7 @@ function checkScore(){
       allSquares[cell].firstChild?.classList.contains("cross"))
       if (crossWins){
         infoDisplay.textContent = "Cross Wins"
+        allSquares.forEach(square => square.replaceWith(square.cloneNode(true)))
       }  
       })
 
