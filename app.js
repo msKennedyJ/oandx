@@ -13,7 +13,7 @@ function createBoard(){
     cellElement.classList.add("square")
     cellElement.id=index
     cellElement.addEventListener("click",addGo)
-    gameboard.append(cellElement)    
+    gameBoard.append(cellElement)    
   })
 };
 
