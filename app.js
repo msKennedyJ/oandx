@@ -8,10 +8,11 @@ const startCells = [
 
 infoDisplay.textContent="Circle Goes First";
 function createBoard(){
-  startCells.forEach((cell,index)=>{
+  startCells.forEach((_cell,index)=>{
     const cellElement=document.createElement("div")
     cellElement.classList.add("square")
     cellElement.id=index
+    cellElement.addEventListener("click",addGo)
     const circleElement = document.createElement("div")
 
     
@@ -20,5 +21,8 @@ function createBoard(){
 
 createBoard();
 
+function addGo(); {
+  console.log("clicked")
+}
 
 
