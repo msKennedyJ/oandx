@@ -43,7 +43,7 @@ body {
   transform: rotate(45deg);
 }
 
-.cross:before, cross:after {
+.cross:before, .cross:after {
   content:"";
   position: "";
   background-color: red;
