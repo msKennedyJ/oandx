@@ -11,10 +11,10 @@ function createBoard(){
   startCells.forEach((cell,index)=>{
     const cellElement=document.createElement("div")
     cellElement.classList.add("square")
+    cellElement.id=index
     const circleElement = document.createElement("div")
-    circleElement.classList.add("cross")
-    cellElement.append(circleElement)
-    gameBoard.append(cellElement)
+
+    
   })
 };
 
