@@ -5,7 +5,7 @@ const startCells = [
   "","","",
   "","",""
 ];
-
+let go = "circle";
 infoDisplay.textContent="Circle Goes First";
 function createBoard(){
   startCells.forEach((_cell,index)=>{
@@ -21,8 +21,9 @@ function createBoard(){
 
 createBoard();
 
-function addGo(); {
-  console.log("clicked")
-}
+function addGo(e) {
+  console.log("clicked",e)
+  
+};
 
 
