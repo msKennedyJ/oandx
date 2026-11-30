@@ -10,6 +10,7 @@ infoDisplay.textContent="Circle Goes First";
 function createBoard(){
   startCelles.forEach((cell,index)=>{
     const cellElement=document.createElement("div")
+    cellElement.classList.add("square")
     gameBoard.appened(cellElement)
   })
 };
