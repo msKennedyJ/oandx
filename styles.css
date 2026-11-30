@@ -45,7 +45,7 @@ body {
 
 .cross:before, .cross:after {
   content:"";
-  position: "";
+  position: absolute;
   background-color: red;
  }
 
