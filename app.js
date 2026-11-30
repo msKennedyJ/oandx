@@ -1,2 +1,2 @@
-const gameBoard = document.querySelector("#gameboard")
-console.log(gameBoard)
+const gameBoard = document.querySelector("#gameboard");
+console.log(gameBoard);
