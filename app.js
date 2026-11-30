@@ -13,9 +13,7 @@ function createBoard(){
     cellElement.classList.add("square")
     cellElement.id=index
     cellElement.addEventListener("click",addGo)
-    const circleElement = document.createElement("div")
-
-    
+    gameboard.append(cellElement)    
   })
 };
 
